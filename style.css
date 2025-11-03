@@ -1,0 +1,145 @@
+body {
+  background: #222222;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+.ball {
+  width: 200px;
+  transition: 1s;
+}
+
+.ball:hover {
+  transform: rotate(360deg);
+  transition: 1s;
+}
+
+
+.pokemonimg {
+  width: 300px;
+  transition: 1s;
+}
+
+.pokemonimg:hover {
+  transform: scale(1.1);
+  transition: 1s;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  width: 95%;
+  margin: 0 auto;
+}
+
+form {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  display: flex;
+  gap: 10px;
+  justify-content: left;
+  margin-left: 100px;
+}
+
+.search,
+#sort {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.05));
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  outline: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3), inset 0 0 20px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+
+option{
+  background-color: #222222;
+}
+.search:hover,
+.sort:hover {
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.4), inset 0 0 25px rgba(255, 255, 255, 0.2);
+  transform: scale(1.03);
+}
+
+.sort {
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.search:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.search::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+.modal {
+  width: 400px;
+  height: 200px;
+  border-radius: 20px;
+  margin: 0 auto;
+  display: none;
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.648);
+  display: none;
+  z-index: 999;
+}
+
+
+.pokeballcard {
+  animation: ball 1s linear infinite;
+}
+
+@keyframes ball {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

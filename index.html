@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemons</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="pokeball.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <img class="ball" src="pokeball.png" alt="">
+            <img class="pokemonimg" src="pokemon-seeklogo.png" alt="">
+
+        </div>
+
+        <form onsubmit="event.preventDefault()">
+            <input oninput="searchpokemon()" class="search" type="text" placeholder="search your pokemon">
+            <select name="" id="sort">
+                <option value="dafault">default</option>
+                <option value="az">a-z</option>
+                <option value="za">z-a</option>
+            </select>
+        </form>
+
+        <div class="cards">
+
+
+        </div>
+
+        <div class="overlay"></div>
+        <div class="modal">
+
+        </div>
+
+
+
+
+
+
+
+        <script type="module" src="main.js"></script>
+</body>
+
+</html>
